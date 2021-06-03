@@ -34,4 +34,3 @@ C++ was chosen for this implementation as latency in a game is very implement an
 Given the artistic inabilities to find the appropriate images, some examples were download to load textures for the invaders and player space ship, all the other drawing are done using SFML or OpenGL as they required no complicated details.
 Fonts are also downloaded from original sources available widely in the internet as Space Invaders Fonts.
 
-![Invaders](https://www.google.com/url?sa=i&url=https%3A%2F%2Fnl.vecteezy.com%2Fvector-kunst%2F14525-space-invader-icons&psig=AOvVaw1roSnKqa6AJzhdZhCfYC93&ust=1622843556082000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJivxsO5_PACFQAAAAAdAAAAABAG)
