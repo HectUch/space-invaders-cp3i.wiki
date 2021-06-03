@@ -1,3 +1,5 @@
+Bellow is a brief description of all technologies used for the implementation of this game. Please be aware, for the sequence on how to download all technologies and have them available on you machine, read the readme file available on the github page for the project for simpler and quicker explanations. 
+
 # Raspberry Pi 4B
 
 The machine that this project is implemented for is a Raspberry PI 4, It is connected to a normal keyboard and Monitor in order to be used for the game.
