@@ -14,4 +14,15 @@ Its specifications are:
 • 2 × micro-HDMI ports (1 × 4kp60 or 2 × 4kp30) ( One used as Screen output)
 • USB-C for input power, supporting 5V 3A operation
 
-# SFML
+# Simple and Fast Multimedia Library(SFML)
+
+This was the API used to implement the visual part of the implementation such as the game screen itself. SFML provides a simple interface to the various components of the raspberry 4B PI, to ease the development of games and multimedia applications. It is composed of five modules: system, window, graphics, audio and network. This is not a API focused on Raspberry PI 4B itself, but as it has Linux in it. It worked very well using the right set-up.
+The documentation is well-written and available at its website: https://www.sfml-dev.org/
+
+#Operational System - Raspberry Pi OS ( Former Raspian)
+
+Raspberry Pi OS is highly optimized for the Raspberry Pi line of compact single-board computers with ARM CPUs. It runs on every Raspberry Pi except the Pico microcontroller. Raspberry Pi OS uses a modified LXDE as its desktop environment with the Openbox stacking window manager, along with a unique theme. This Operational Systems was loaded into the SD card connected to this project RaspBerry Pi 4B.
+
+# Language C++
+
+C++ was chosen for this implementation as latency in a game is very implement and also as it is a oriented-objective language.
