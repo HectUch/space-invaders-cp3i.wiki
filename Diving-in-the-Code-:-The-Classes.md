@@ -14,15 +14,15 @@ It instantiate the bullets as objects, where it is possible to use them in other
 
 These are the enemies it has a position, score that it will provide to the player once it is killed and its type of invaders (for screen drawing and score points)
 
-#barriers.h:
+# barriers.h:
 
 This class is not implementated yet, but its idea it that it have a fixe position and a number of parts that can be damaged by a bullets and destroying it after hit.
 
-#GameEngine.h:
+# GameEngine.h:
 
 Responsible for all game inteligence and interaction and contains every single class mentions previously ( 1 Player, 55 Invaders, N bullets and 4 Barriers)
 
-#GameScreen.h: 
+# GameScreen.h: 
 
 This class is used to receive the gameEngine status and draw it on the screen using SFML API for player feedback.
  
