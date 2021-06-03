@@ -28,3 +28,10 @@ Raspberry Pi OS(Former Raspian) is highly optimized for the Raspberry Pi line of
 # Language C++
 
 C++ was chosen for this implementation as latency in a game is very implement and also as it is a oriented-objective language.
+
+# Images and Game Font
+
+Given the artistic inabilities to find the appropriate images, some examples were download to load textures for the invaders and player space ship, all the other drawing are done using SFML or OpenGL as they required no complicated details.
+Fonts are also downloaded from original sources available widely in the internet as Space Invaders Fonts.
+
+![Invaders Texture Example](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.amazon.com%2FMakarios-LLC-Invaders-Trucks-Laptop%2Fdp%2FB07LD7358D&psig=AOvVaw0tM4yaUdhQS3QSqn52rcb_&ust=1622843412538000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMCikP24_PACFQAAAAAdAAAAABAF) 
